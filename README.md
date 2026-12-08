@@ -1,8 +1,7 @@
 # Minecraft Mod Downloader
 
 > 📦 A tool to download Minecraft mods from **Modrinth** and **CurseForge**.  
-> 🎉 **This project has been REVIVED in 2025!**  
-> The old implementation has been moved to the [`/legacy`](./legacy) folder.
+> As of 2026, just use PrismLauncher dawg
 
 A Python script to download Minecraft mods from Modrinth and Curseforge automatically.
 Supports single mod downloads, batch downloads from a list, and dependency resolution (Auto download still WIP (i dont even know if i will actually finish it lmao))
